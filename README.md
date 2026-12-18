@@ -692,10 +692,10 @@ The table below documents five specific activities where Code0 assisted during t
 
 ## Author
 
-**Name:** Khushboo Kumari  
-**GitHub:** _(add your GitHub username)_  
-**Assessment:** Software Developer Intern — Frigga Cloud Labs  
-**Submission date:** December 18, 2026
+Name: Khushboo Kumari  
+GitHub:[25mcmc10-khushboo](https://github.com/25mcmc10-khushboo)
+Assessment:Software Developer Intern — Frigga Cloud Labs  
+Submission date:December 18, 2026
 
 ---
 
